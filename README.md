@@ -154,6 +154,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - **[dsh4vscode](https://github.com/DoggyHU/dsh4vscode)** — 由 DSH 支撑的 VS Code 聊天窗口。
 - **[dsh-plugin-open-editor](https://github.com/Civitasv/dsh-plugin-open-editor)** — 在本地编辑器打开工作区。
 - **[dsh-launcher](https://github.com/iceleaf916/dsh-launcher)** — macOS 菜单栏启动器。
+- **[dsh-plus-plus](https://github.com/Jensen-Yao/dsh-plus-plus)** — Windows WPF 桌面控制台：一键启停 dsh web、手机入口（Wi-Fi/域名/Tailscale）、防火墙放行与存储位置管理。
 - **[browser-automation](https://github.com/JohnXu22786/browser-automation)** — Web Bridge：浏览器自动化 MCP。
 - **[computer-control](https://github.com/JohnXu22786/computer-control)** — 桌面控制。
 
