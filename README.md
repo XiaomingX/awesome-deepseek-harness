@@ -132,6 +132,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - **[dsh-replay](https://github.com/zoahdev/dsh-replay)** — 时间旅行调试器。
 - **[dsh-token-usage](https://github.com/jiamuAi/dsh-token-usage)** — Codex 风格 token 用量面板。
+- **[DSH-SessionManager](https://github.com/BISTU-guheihei/DSH-SessionManager)** — 会话管理工具：回收站删除（可恢复）/归档/统计详情/缓存清理，深色鲸鱼娘主题 GUI + 命令行，Windows/Linux 预编译。
 - **[dsh-usage-panel](https://github.com/AlfredChaos/dsh-usage-panel)** — 以设置页形式展示 token 用量统计。
 - **[dsh-web-billing](https://github.com/bpc-oss/dsh-web-billing)** — 人民币/美元 token 计费。
 - **[dsh-budget](https://github.com/PerryLink/dsh-budget)** — DeepSeek Harness 的成本治理。
